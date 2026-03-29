@@ -4,8 +4,9 @@ const Counter = () => {
   const [count, setCount] = useState(0);
   const [log, setArr] = useState([]);
   function handleClick() {
-    setCount((count) => count + 1);
-    setArr((log) => [...log, `Новое значение: ${count + 1}`]);
+    const newCount = count + 1;
+    setCount(newCount);
+    setArr((log) => [...log, `Новое значение: ${newCount}`]);
   }
   return (
     <div>
